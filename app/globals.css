@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-charcoal text-warm-white font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-saffron/40 text-warm-white;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-mustard;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-saffron px-6 py-3 font-semibold text-warm-white transition-all duration-300 hover:bg-saffron/90 hover:shadow-glow-saffron active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-mustard bg-transparent px-6 py-3 font-semibold text-mustard transition-all duration-300 hover:bg-mustard hover:text-charcoal active:scale-95;
+  }
+
+  .btn-street {
+    @apply inline-flex items-center justify-center gap-2 rounded-none border-4 border-charcoal bg-mustard px-6 py-3 font-black uppercase tracking-wider text-charcoal shadow-street transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#1A1A1A] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none;
+  }
+
+  .section-padding {
+    @apply px-4 py-16 sm:px-6 lg:px-8 lg:py-24;
+  }
+
+  .section-light {
+    @apply bg-warm-white text-charcoal;
+  }
+
+  .section-dark {
+    @apply bg-charcoal text-warm-white;
+  }
+
+  .heading-display {
+    @apply font-display text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl;
+  }
+
+  .cuisine-card-indian {
+    @apply transition-all duration-500 hover:shadow-glow-saffron hover:ring-2 hover:ring-saffron/50;
+  }
+
+  .cuisine-card-chinese {
+    @apply transition-all duration-500 hover:shadow-glow-crimson hover:ring-2 hover:ring-crimson/50;
+  }
+
+  .cuisine-card-burgers {
+    @apply transition-all duration-500 hover:shadow-glow-mustard hover:ring-2 hover:ring-mustard/50;
+  }
+
+  .menu-card-indian {
+    @apply rounded-2xl border border-saffron/20 bg-gradient-to-br from-charcoal to-charcoal/90;
+  }
+
+  .menu-card-chinese {
+    @apply rounded-2xl border border-crimson/20 bg-gradient-to-br from-charcoal to-charcoal/90;
+  }
+
+  .menu-card-burgers {
+    @apply rounded-none border-4 border-charcoal bg-mustard/10 shadow-street skew-x-0;
+  }
+
+  .spice-bar {
+    @apply h-1.5 rounded-full bg-charcoal/40;
+  }
+
+  .spice-bar-fill {
+    @apply h-full rounded-full transition-all duration-500;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
